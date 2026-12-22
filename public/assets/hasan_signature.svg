@@ -1,0 +1,27 @@
+<svg width="1000" height="560" viewBox="0 0 1000 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="560" fill="#000000" />
+  <defs>
+    <filter id="luxury-white-glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.6" result="blurTight" />
+      <feColorMatrix in="blurTight" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.48 0" result="glowTight" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="11.0" result="blurWide" />
+      <feColorMatrix in="blurWide" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.24 0" result="glowWide" />
+      <feMerge>
+        <feMergeNode in="glowWide" />
+        <feMergeNode in="glowTight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#luxury-white-glow)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path id="opening-flourish" stroke-width="3.1" d="M 190 228 C 298 198, 468 168, 614 148 C 482 170, 376 190, 314 206 C 332 152, 348 92, 348 74 C 348 52, 304 52, 240 80 C 142 124, 62 214, 72 288 C 82 356, 178 368, 308 344 C 464 316, 658 268, 804 256 C 876 250, 922 260, 948 276" />
+    <path id="h-left-stem" stroke-width="3.4" d="M 314 206 C 300 244, 286 286, 274 318 C 268 334, 278 336, 294 318" />
+    <path id="h-right-stem" stroke-width="3.4" d="M 426 112 C 408 168, 378 248, 360 298 C 354 314, 366 312, 384 292" />
+    <path id="letter-a1" stroke-width="3.2" d="M 452 214 C 444 202, 422 204, 404 232 C 386 260, 390 290, 412 288 C 434 286, 452 250, 462 210 C 454 242, 444 276, 456 282 C 468 288, 490 262, 506 230" />
+    <path id="letter-s" stroke-width="3.2" d="M 506 230 C 518 208, 530 194, 534 206 C 536 214, 522 230, 526 244 C 530 260, 536 274, 522 284 C 508 294, 488 288, 490 274 C 492 262, 512 270, 530 264 C 548 258, 562 236, 576 214" />
+    <path id="letter-a2" stroke-width="3.2" d="M 612 198 C 604 186, 582 188, 564 216 C 546 244, 550 274, 572 272 C 594 270, 612 234, 620 194 C 612 226, 602 260, 614 266 C 626 272, 644 246, 658 214" />
+    <path id="letter-n" stroke-width="3.2" d="M 658 214 C 662 200, 656 232, 644 262 C 658 228, 680 190, 698 190 C 712 190, 704 222, 696 244 C 690 262, 704 266, 728 252 C 748 240, 766 226, 780 218" />
+    <path id="lower-loop-flourish" stroke-width="2.9" d="M 702 296 C 644 358, 560 434, 464 476 C 368 518, 266 516, 240 476 C 214 438, 272 384, 408 338 C 536 296, 678 276, 804 274" />
+    <path id="underline-echo" stroke-width="1.5" d="M 468 338 C 574 308, 686 292, 784 290" />
+  </g>
+</svg>
