@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your live Netlify/custom domain after deploying:
+# Sitemap: https://YOUR-DOMAIN.netlify.app/sitemap.xml
